@@ -1,0 +1,17 @@
+; MT5627NSLR_XB05AA_30_FT_EWT.def : Declares the module parameters for the DLL.
+
+LIBRARY      "MT5627NSLR_XB05AA_30_FT_EWT"
+
+EXPORTS
+    ; Explicit exports can go here
+    DLLTest    @1
+    StartTest  @2
+    EndTest    @3
+    GetPTSProgramFileVer @4
+    StartLot @5
+    FinishLot @6
+    LoadInit    @7
+
+
+;[Parameter Data Sheet name]
+;MT5627NSLR_XB05AA_30_FT_EWT
